@@ -19,7 +19,7 @@ const Section: FC<{ children: React.ReactNode; className?: string }> = ({
 export const Header = () => {
   const { handleChangeLanguage, currentLanguage } = useINTL();
   return (
-    <header className="sticky top-2 w-full z-10 flex items-center justify-end">
+    <header className="sticky top-2 border-1 border-gray-700 w-fit pl-2 pr-2 ml-auto bg-gray-900 rounded-md z-10 flex items-center justify-end">
       <Section>
         <a
           href={USER_INFO.linkedIn}
@@ -67,6 +67,12 @@ export const Header = () => {
             value={Languages.EN_US}
           >
             {IconsFlags.en_US}
+          </option>
+          <option
+            className="rounded-sm bg-gray-900 border-0"
+            value={Languages.ES_ES}
+          >
+            {IconsFlags.es_ES}
           </option>
         </select>
       </Section>

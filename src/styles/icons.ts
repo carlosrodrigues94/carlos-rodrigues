@@ -1,7 +1,7 @@
 import getUnicodeFlagIcon from "country-flag-icons/unicode";
 import {
-  SiReact,
   IconType,
+  SiReact,
   SiDocker,
   SiTypescript,
   SiRedux,
@@ -13,6 +13,29 @@ import {
   SiNestjs,
   SiNodedotjs,
   SiAmazondynamodb,
+  SiTerraform,
+  SiMysql,
+  SiAwslambda,
+  SiAmazonec2,
+  SiAmazons3,
+  SiGooglecloud,
+  SiGraphql,
+  SiExpress,
+  SiAdonisjs,
+  SiFastify,
+  SiAmazonecs,
+  SiAmazonsqs,
+  SiTailwindcss,
+  SiLinux,
+  SiRabbitmq,
+  SiKubernetes,
+  SiRedis,
+  SiApachekafka,
+  SiMui,
+  SiPython,
+  SiDjango,
+
+  // HEX
   SiReactHex,
   SiTypescriptHex,
   SiGoHex,
@@ -25,90 +48,129 @@ import {
   SiNestjsHex,
   SiNodedotjsHex,
   SiDockerHex,
-  SiTerraform,
-  SiMysql,
-  SiAwslambda,
-  SiAmazonec2,
-  SiAmazons3,
-  SiGooglecloud,
   SiTerraformHex,
   SiMysqlHex,
   SiAwslambdaHex,
   SiAmazonec2Hex,
   SiAmazons3Hex,
   SiGooglecloudHex,
-  SiGraphql,
   SiGraphqlHex,
-  SiAdonisjs,
-  SiAdonisjsHex,
-  SiExpress,
   SiExpressHex,
-  SiAmazonecs,
+  SiAdonisjsHex,
+  SiFastifyHex,
   SiAmazonecsHex,
-  SiAmazonsqs,
   SiAmazonsqsHex,
-  SiTailwindcss,
   SiTailwindcssHex,
-  SiLinux,
   SiLinuxHex,
+  SiRabbitmqHex,
+  SiKubernetesHex,
+  SiRedisHex,
+  SiApachekafkaHex,
+  SiMuiHex,
+  SiPythonHex,
+  SiDjangoHex,
 } from "@icons-pack/react-simple-icons";
+
 import { FaLinkedin, FaGithub } from "react-icons/fa";
 import { SiGmail } from "react-icons/si";
+import { TbBrandAzure } from "react-icons/tb";
+
+/** Microsoft Azure is not in @icons-pack/react-simple-icons; Tabler provides a brand mark. */
+const SiAzure = TbBrandAzure as IconType;
+
+/** Azure brand blue (Simple Icons no longer ships SiMicrosoftazure). */
+const SiAzureHex = "#0078D4";
 
 export const icons: Record<string, IconType> = {
+  // Frontend
   react: SiReact,
-  typescript: SiTypescript,
-  go: SiGo,
-  redux: SiRedux,
   nextjs: SiNextdotjs,
-  jest: SiJest,
-  dynamodb: SiAmazondynamodb,
-  mongodb: SiMongodb,
-  postgresql: SiPostgresql,
-  nestjs: SiNestjs,
+  redux: SiRedux,
+  tailwind: SiTailwindcss,
+  materialui: SiMui,
+
+  // Backend
   nodejs: SiNodedotjs,
-  docker: SiDocker,
-  terraform: SiTerraform,
+  typescript: SiTypescript,
+  nestjs: SiNestjs,
+  express: SiExpress,
+  adonisjs: SiAdonisjs,
+  fastify: SiFastify,
+  graphql: SiGraphql,
+  python: SiPython,
+  django: SiDjango,
+  go: SiGo,
+
+  // Databases
+  postgresql: SiPostgresql,
+  mongodb: SiMongodb,
   mysql: SiMysql,
+  dynamodb: SiAmazondynamodb,
+  redis: SiRedis,
+
+  // Cloud / DevOps
+  aws: SiAmazonec2, // generic AWS fallback
   lambda: SiAwslambda,
   ec2: SiAmazonec2,
   s3: SiAmazons3,
-  gcp: SiGooglecloud,
-  graphql: SiGraphql,
-  adonisjs: SiAdonisjs,
-  express: SiExpress,
   ecs: SiAmazonecs,
   sqs: SiAmazonsqs,
-  tailwind: SiTailwindcss,
+  terraform: SiTerraform,
+  docker: SiDocker,
+  kubernetes: SiKubernetes,
+  gcp: SiGooglecloud,
+  azure: SiAzure,
   linux: SiLinux,
+
+  // Messaging / Streaming
+  rabbitmq: SiRabbitmq,
+  kafka: SiApachekafka,
+
+  // Testing
+  jest: SiJest,
 };
 
 export const iconColors: Record<string, string> = {
   react: SiReactHex,
-  typescript: SiTypescriptHex,
-  go: SiGoHex,
-  redux: SiReduxHex,
   nextjs: SiNextdotjsHex,
-  jest: SiJestHex,
-  dynamodb: SiAmazondynamodbHex,
-  mongodb: SiMongodbHex,
-  postgresql: SiPostgresqlHex,
-  nestjs: SiNestjsHex,
+  redux: SiReduxHex,
+  tailwind: SiTailwindcssHex,
+  materialui: SiMuiHex,
+
   nodejs: SiNodedotjsHex,
-  docker: SiDockerHex,
-  terraform: SiTerraformHex,
+  typescript: SiTypescriptHex,
+  nestjs: SiNestjsHex,
+  express: SiExpressHex,
+  adonisjs: SiAdonisjsHex,
+  fastify: SiFastifyHex,
+  graphql: SiGraphqlHex,
+  python: SiPythonHex,
+  django: SiDjangoHex,
+  go: SiGoHex,
+
+  postgresql: SiPostgresqlHex,
+  mongodb: SiMongodbHex,
   mysql: SiMysqlHex,
+  dynamodb: SiAmazondynamodbHex,
+  redis: SiRedisHex,
+
+  aws: SiAmazonec2Hex,
   lambda: SiAwslambdaHex,
   ec2: SiAmazonec2Hex,
   s3: SiAmazons3Hex,
-  gcp: SiGooglecloudHex,
-  graphql: SiGraphqlHex,
-  adonisjs: SiAdonisjsHex,
-  express: SiExpressHex,
   ecs: SiAmazonecsHex,
   sqs: SiAmazonsqsHex,
-  tailwind: SiTailwindcssHex,
+  terraform: SiTerraformHex,
+  docker: SiDockerHex,
+  kubernetes: SiKubernetesHex,
+  gcp: SiGooglecloudHex,
+  azure: SiAzureHex,
   linux: SiLinuxHex,
+
+  rabbitmq: SiRabbitmqHex,
+  kafka: SiApachekafkaHex,
+
+  jest: SiJestHex,
 };
 
 export const IconsSocialMedia = {
@@ -120,4 +182,5 @@ export const IconsSocialMedia = {
 export const IconsFlags = {
   en_US: getUnicodeFlagIcon("US"),
   pt_BR: getUnicodeFlagIcon("BR"),
+  es_ES: getUnicodeFlagIcon("ES"),
 };

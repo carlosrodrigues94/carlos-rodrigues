@@ -19,7 +19,7 @@ export const ExperienceSection: React.FC<ExperienceSectionProps> = (props) => {
 
   return (
     <div className="w-full py-8 ">
-      <h2 className="text-3xl font-bold text-white text-center mb-12">
+      <h2 className="text-2xl font-bold text-white text-center mb-12">
         {translate("EXPERIENCE")}
       </h2>
 
