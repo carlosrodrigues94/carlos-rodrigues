@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 export enum Languages {
   PT_BR = "pt_BR",
   EN_US = "en",
+  ES_ES = "es",
 }
 
 export const useINTL = () => {

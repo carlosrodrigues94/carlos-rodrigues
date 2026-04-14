@@ -1,4 +1,5 @@
 import { Experience } from "../types";
+import { ExperienceTechnologies } from "./experience-technologies";
 
 interface ExperienceItemProps {
   experience: Experience;
@@ -15,12 +16,11 @@ export const ExperienceItem: React.FC<ExperienceItemProps> = ({
     <div
       className={`
         flex 
-        w-60 
-        mb-6 
+        min-sm:w-5/12
+        mb-6
         max-sm:ml-0 
         max-sm:mr-0 
-        max-sm:w-80
-        
+        max-sm:w-full
         ${isEven ? "ml-auto" : "ml-0"}
       `}
     >
@@ -31,6 +31,7 @@ export const ExperienceItem: React.FC<ExperienceItemProps> = ({
         <h3 className="text-xl font-bold text-white">{experience.company}</h3>
         <h5 className="text-sm font-bold text-white">{experience.period}</h5>
         <p className="text-sm text-white mt-2">{experience.description}</p>
+        <ExperienceTechnologies technologies={experience.technologies} />
       </div>
 
       <div

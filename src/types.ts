@@ -14,6 +14,7 @@ export interface Experience {
   title: string;
   description: string;
   color: string;
+  technologies: string[];
 }
 
 export interface Certification {
@@ -24,11 +25,22 @@ export interface Certification {
   description: string;
 }
 
+export interface TemporaryExperience extends Omit<Experience, "period"> {
+  id: string;
+  company: string;
+  periodInMonths: number;
+  title: string;
+  description: string;
+  color: string;
+  technologies: string[];
+}
+
 export interface PortfolioData {
   name: string;
   title: string;
   skills: string[];
   technologies: string[];
   experiences: Experience[];
+  temporaryExperiences: TemporaryExperience[];
   certifications: Certification[];
 }

@@ -8,7 +8,7 @@ export const CardTechnologiesContainer = () => {
   const { translate } = useINTL();
   return (
     <div className="w-full flex items-center flex-col">
-      <h2 className="ml-auto mr-auto text-2xl mb-8">
+      <h2 className="ml-auto mr-auto text-2xl font-bold mb-8">
         {translate("TECHNOLOGIES")}
       </h2>
       <div

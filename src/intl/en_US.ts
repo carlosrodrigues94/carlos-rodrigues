@@ -1,10 +1,6 @@
 export const en_US = {
-  WHO_AM_I: `Hi, I'm Carlos a passionate and experienced Software Engineer
-        specialized in building scalable, event-driven applications using
-        Node.js, NestJS, React, and AWS. I have a strong background in designing
-        robust backend systems, implementing clean architecture principles, and
-        delivering high-quality solutions for millions of users.`,
-  DEBEX_GROUP_EXPERIENCE: `Building and maintaining an ERP platform focused on helping Brazilian businesses reach more customers.`,
+  WHO_AM_I: "Hi. My name is Carlos, and I am a Full Stack Software Engineer with over <highlight>{{years}} years of experience </highlight> specializing in building systems.",
+  DEBEX_GROUP_EXPERIENCE: `I worked on building and maintaining an ERP platform focused on helping Brazilian businesses reach more customers.`,
   ILIA_DIGITAL_EXPERIENCE: `I Worked allocated on a cryptocurrency assets company, working on legacy code migration and performance improvements.`,
   ROCKET_CHAT_EXPERIENCE: `I worked on the main Rocket.Chat platform, making fixes and implementing improvements, including authentication and integration with other systems used by over 1 million clients worldwide.`,
   SYSMAP_EXPERIENCE: `I’m currently working at Natura&Co, where I help design and set up environments and improve system performance for over 30 million clients.`,
@@ -12,7 +8,12 @@ export const en_US = {
   THE_STEPS_IO_EXPERIENCE: `I work as a full stack developer implementing new features and improvements in a system focused on assisting the company formation process in the United States.`,
   TECHNOLOGIES: "Technologies",
   CERTIFICATIONS: "Certifications",
+  CHALLENGES: "Challenges",
   EXPERIENCE: "Experience",
+  TECH_STACK: "Tech Stack",
+  ADDITIONAL_TEMPORARY_EXPERIENCES: "Additional Temporary Experiences",
+  TEMP_DURATION_ONE_MONTH: "1 month",
+  TEMP_DURATION_MONTHS: "{{count}} months",
   CERTIFICATION_EF_SET:
     "English proficiency certification by EF Standard English Test (EF SET), designed to assess reading and listening skills based on the CEFR (Common European Framework of Reference for Languages).",
   CERTIFICATION_FIAP:
@@ -56,4 +57,27 @@ export const en_US = {
         to receive SMS messages. The solution is currently in production,
         supporting all existing and new Natura &CO clients, over 14 million
         users.`,
+
+  SERASA_EXPERIAN_TEMP_EXPERIENCE: `Worked at Serasa Experian, contributing to both frontend and backend development of a large-scale credit and business data solution.
+Designed and implemented features for the "Reports" module, enabling data visualization and insights for end users.
+Built backend services using Python (Django) and Node.js, integrating with internal systems and handling data processing.
+Developed frontend features using React and TypeScript, focusing on performance and user experience.
+Worked with PostgreSQL for data modeling and optimization, ensuring efficient handling of large datasets.`,
+
+  RIVIAN_AUTOMOTIVE_TEMP_EXPERIENCE: `
+Developed and maintained microfrontend applications using React and GraphQL, contributing to a scalable and modular frontend architecture.
+Worked on Work Order services, building and enhancing backend functionalities using Node.js and NestJS.
+Designed GraphQL APIs to optimize data fetching and improve performance across distributed frontend applications.
+Leveraged AWS services such as ECS, Lambda, S3, and SQS to support scalable and event-driven systems.
+Collaborated with cross-functional teams in an agile environment to deliver high-quality features with a focus on performance and maintainability.
+`
+  ,
+  EAGLE_SCD_TEMP_EXPERIENCE: `
+Led the implementation of multiple bank payment methods within credit products, integrating Itaú, Caixa, Banco do Brasil, and Bradesco.
+Designed and developed payment flows using PIX, ensuring reliability, consistency, and proper transaction handling across systems.
+Built and maintained backend services using Node.js and NestJS, focusing on scalability and clean architecture.
+Implemented asynchronous communication using RabbitMQ to handle payment processing and improve system resilience.
+Worked with MongoDB and PostgreSQL for data modeling and persistence, ensuring data integrity in financial operations.
+Collaborated closely with product and business teams to deliver secure and compliant payment solutions.
+`
 };
